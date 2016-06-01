@@ -1,3 +1,4 @@
+![Sample and Code](https://github.com/kmuto/reviewindesignbook/blob/master/title.jpg)
 # 『Re:VIEW+InDesign制作技法』情報
 
 同人誌『[Re:VIEW+InDesign制作技法](http://review.kmuto.jp/)』の情報ページです。
