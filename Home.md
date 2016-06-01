@@ -1,6 +1,6 @@
 # 『Re:VIEW+InDesign制作技法』情報
 
-同人誌『[Re:VIEW+InDesign制作技法(http://review.kmuto.jp/)]』の情報ページです。
+同人誌『[[Re:VIEW+InDesign制作技法(http://review.kmuto.jp/)]]』の情報ページです。
 
 - [本書の目次(https://github.com/kmuto/reviewindesignbook/toc.md)]
 - 本文紙面レイアウトのInDesignパッケージ
