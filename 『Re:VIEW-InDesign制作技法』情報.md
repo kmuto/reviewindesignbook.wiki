@@ -19,3 +19,8 @@
 - [libinstructions](https://github.com/kmuto/libinstructions) : 本書で利用するXML/HTMLメソッドライブラリを配布しています。
 - [Re:VIEW](http://reviewml.org/) : Re:VIEWのランディングページです。
 - [Re:VIEW GitHub](https://github.com/kmuto/review) : Re:VIEWのGitHubです。
+
+## 注意
+- ソフトウェアのバージョンアップなどによって、動作しなくなる可能性があります。
+- 提供するファイルは無保証です。利用したことによる損害に一切の責任を負いません。
+- 各提供ファイルはMIT Licenseを適用しています。アーカイブ内のCOPYINGファイルを参照してください。
