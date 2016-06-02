@@ -6,14 +6,13 @@
 - [本書の目次](https://github.com/kmuto/reviewindesignbook/blob/master/toc.md)
 - 本文紙面レイアウトのInDesignパッケージ
   - inddファイルはCS6版です。それ以外のバージョンをお使いの方は、idmlファイルを開き、indd拡張子で保存し直してください。
-  - 紙面レイアウトにはMITライセンスを適用します。
 - 本文目次レイアウトのInDesignパッケージ
   - inddファイルはCS6版です。それ以外のバージョンをお使いの方は、idmlファイルを開き、indd拡張子で保存し直してください。
-  - 紙面レイアウトにはMITライセンスを適用します。
-- サンプルドキュメント
-  - 本書の組見本のRe:VIEWファイル、およびメタファイルを収録しています。
-- 完成済みのXMLフィルタプログラムアーカイブ
-- 完成済みのbook-IDGXMLファイルアーカイブ
+- [サンプルドキュメント](https://github.com/kmuto/reviewindesignbook/blob/master/sampledoc.zip)
+  - 本書の組見本のRe:VIEWファイル、画像ファイル、メタファイル、PDFファイルを収録しています。
+- 完成済みのXMLフィルタプログラム
+- 完成済みのbook-IDGXMLファイル
+  - hwj-Scriptsプログラム集を展開し、そのなかにこのbook-IDGXMLアーカイブのフォルダを配置して利用します。
 
 ## 外部リンク
 - [Indesign Hacking with JavaScript](https://kmuto.jp/indesign/) : 本書でも利用するJavaScriptプログラムを配布しています。
