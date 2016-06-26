@@ -4,6 +4,8 @@
 同人誌『[Re:VIEW+InDesign制作技法](http://review.kmuto.jp/)』の情報ページです。
 
 - [本書の目次](https://github.com/kmuto/reviewindesignbook/blob/master/toc.md)
+
+## ダウンロード
 - [本文紙面レイアウトのInDesignパッケージ](https://github.com/kmuto/reviewindesignbook/blob/master/body-layout.zip?raw=true)
   - inddファイルはCS6版です。それ以外のバージョンをお使いの方は、idmlファイルを開き、indd拡張子で保存し直してください。
 - [本文目次レイアウトのInDesignパッケージ](https://github.com/kmuto/reviewindesignbook/blob/master/toc-layout.zip?raw=true)
