@@ -5,6 +5,9 @@
 
 - [本書の目次](https://github.com/kmuto/reviewindesignbook/blob/master/toc.md)
 
+## 販売
+[達人出版会](http://tatsu-zine.com/books/review-indesign/)より電子版（PDF/EPUB、1,500円+税）を刊行しています。
+
 ## ダウンロード
 - [本文紙面レイアウトのInDesignパッケージ](https://github.com/kmuto/reviewindesignbook/blob/master/body-layout.zip?raw=true)
   - inddファイルはCS6版です。それ以外のバージョンをお使いの方は、idmlファイルを開き、indd拡張子で保存し直してください。
