@@ -4,6 +4,7 @@
 同人誌『[Re:VIEW+InDesign制作技法](http://review.kmuto.jp/)』の情報ページです。
 
 - [本書の目次](https://github.com/kmuto/reviewindesignbook/blob/master/toc.md)
+- [正誤表](https://github.com/kmuto/reviewindesignbook/issues) （GitHubのissue機能を利用しています。ご報告はissue、メール、Twitter等でお寄せください。なお、一覧性確保のため、正誤表掲載扱いとしたissueは「close」操作をしません）
 
 ## 販売
 [達人出版会](http://tatsu-zine.com/books/review-indesign/)より電子版（PDF/EPUB、1,500円+税）を刊行しています。
